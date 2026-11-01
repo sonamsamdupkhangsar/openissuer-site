@@ -853,6 +853,18 @@
   font-weight: 800;
 }
 
+.repositoryLinks span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 0 11px;
+  border: 1px solid #d8ded8;
+  border-radius: 5px;
+  color: #56645f;
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
 .calloutLinks {
   margin-top: 18px;
 }

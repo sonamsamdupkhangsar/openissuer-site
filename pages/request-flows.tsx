@@ -16,6 +16,7 @@ type Flow = {
 }
 
 const githubBase = 'https://github.com/sonamsamdupkhangsar'
+const privateRepositories = new Set(['authorization', 'authzmanager', 'do-k8-terraform'])
 
 const flows: Flow[] = [
   {
@@ -138,7 +139,9 @@ export default function RequestFlows() {
                 ))}
               </div>
               <div className={styles.repositoryLinks} aria-label={`${flow.eyebrow} source repositories`}>
-                {flow.repositories.map((repository) => (
+                {flow.repositories.map((repository) => privateRepositories.has(repository) ? (
+                  <span className={styles.privateRepository} key={repository}>{repository} (private)</span>
+                ) : (
                   <a href={`${githubBase}/${repository}`} key={repository}>{repository}</a>
                 ))}
               </div>

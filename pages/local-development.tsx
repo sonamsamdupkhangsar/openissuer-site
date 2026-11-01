@@ -211,9 +211,6 @@ https://business1.admin.openissuer.test:9093`}</code></pre>
           </section>
 
           <div className={styles.linkGrid}>
-            <a href="https://github.com/sonamsamdupkhangsar/authorization/blob/main/docs/07-local-development.md">
-              Authorization local HTTPS details
-            </a>
             <Link href="/source-repositories">Browse service repositories</Link>
             <Link href="/operations-guide">Continue to Kubernetes operations</Link>
           </div>

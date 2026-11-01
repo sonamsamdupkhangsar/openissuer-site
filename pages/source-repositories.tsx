@@ -5,6 +5,7 @@ import styles from '../styles/site.module.css'
 type Repository = {
   name: string
   description: string
+  public?: boolean
 }
 
 type RepositoryGroup = {
@@ -20,7 +21,7 @@ const groups: RepositoryGroup[] = [
     title: 'Identity and authorization',
     description: 'Token issuance, authentication, account state, users, and role assignments.',
     repositories: [
-      { name: 'authorization', description: 'OAuth2, OpenID Connect, tenant issuers, clients, consent, and passkeys.' },
+      { name: 'authorization', description: 'OAuth2, OpenID Connect, tenant issuers, clients, consent, and passkeys.', public: false },
       { name: 'authentication-rest-service', description: 'Credential authentication and user sign-in verification.' },
       { name: 'account-rest-service', description: 'Account activation, password recovery, locking, and account state.' },
       { name: 'user-rest-service', description: 'User profiles, organization-aware user lookup, and profile photos.' },
@@ -32,7 +33,7 @@ const groups: RepositoryGroup[] = [
     description: 'Organizations, subdomains, administrative workflows, and tenant-scoped management.',
     repositories: [
       { name: 'organization-rest-service', description: 'Organizations, subdomain mappings, memberships, and default organizations.' },
-      { name: 'authzmanager', description: 'Admin interface for organizations, users, roles, OAuth clients, and profiles.' },
+      { name: 'authzmanager', description: 'Admin interface for organizations, users, roles, OAuth clients, and profiles.', public: false },
     ],
   },
   {
@@ -57,7 +58,7 @@ const groups: RepositoryGroup[] = [
     title: 'Infrastructure',
     description: 'Reference Kubernetes infrastructure and shared application packaging.',
     repositories: [
-      { name: 'do-k8-terraform', description: 'DigitalOcean Kubernetes, Gateway API, DNS, TLS, CloudNativePG, and Helmfile.' },
+      { name: 'do-k8-terraform', description: 'DigitalOcean Kubernetes, Gateway API, DNS, TLS, CloudNativePG, and Helmfile.', public: false },
       { name: 'sonam-helm-chart', description: 'Shared Helm chart used to package OpenIssuer application workloads.' },
     ],
   },
@@ -88,12 +89,12 @@ export default function SourceRepositories() {
         </nav>
 
         <section className={styles.contentPage}>
-          <p className={styles.eyebrow}>Open source</p>
+          <p className={styles.eyebrow}>Project repositories</p>
           <h1>Find the code behind each platform capability.</h1>
           <p>
-            OpenIssuer is split into focused service repositories. Start with the
-            repository that owns the workflow you want to understand, then follow its
-            README for service-specific development and deployment details.
+            OpenIssuer is split into focused service repositories. Public repositories
+            link directly to their source; private production repositories are listed
+            for architectural context without exposing a broken public link.
           </p>
 
           <div className={styles.sourceActions}>
@@ -108,7 +109,13 @@ export default function SourceRepositories() {
                 <p>{group.description}</p>
               </div>
               <div className={styles.repositoryGrid}>
-                {group.repositories.map((repository) => (
+                {group.repositories.map((repository) => repository.public === false ? (
+                  <div className={styles.repositoryItem} key={repository.name}>
+                    <strong>{repository.name}</strong>
+                    <span>{repository.description}</span>
+                    <small>Private repository</small>
+                  </div>
+                ) : (
                   <a
                     className={styles.repositoryItem}
                     href={`${githubBase}/${repository.name}`}

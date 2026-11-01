@@ -210,7 +210,7 @@ export default function ApiReference() {
             <Link href="/demo">Test the live NextAuth clients</Link>
             <Link href="/security">Review security and trust guidance</Link>
             <Link href="/request-flows">Trace the authorization flow</Link>
-            <a href="https://github.com/sonamsamdupkhangsar/authorization">Authorization source</a>
+            <Link href="/source-repositories">Browse project repositories</Link>
           </div>
         </section>
       </main>
