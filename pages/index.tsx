@@ -131,7 +131,7 @@ export default function Home() {
             <p className={styles.eyebrow}>For small businesses</p>
             <h2>Launch tenant-specific sign-in without rebuilding OAuth.</h2>
             <p>
-              Each tenant can use its own issuer host, admin portal, OAuth clients, and
+              Each tenant can use its own issuer host, console, OAuth clients, and
               organization membership while OpenIssuer keeps the platform services shared.
             </p>
           </div>

@@ -7,7 +7,7 @@ const demos = [
     name: 'Demo tenant',
     description: 'A public demo tenant using its own issuer host and NextAuth client.',
     appUrl: 'https://demo.openissuer.com/nextauth',
-    adminUrl: 'https://demo.admin.openissuer.com',
+    consoleUrl: 'https://demo.console.openissuer.com',
     issuer: 'https://demo.openissuer.com/issuer',
     callback: 'https://demo.openissuer.com/nextauth/api/auth/callback/myauth',
   },
@@ -58,7 +58,7 @@ export default function Demo() {
           <p>
             The demo uses a live tenant issuer URL and the standard OIDC authorization
             code flow with PKCE through NextAuth. The demo tenant has its own issuer,
-            admin portal, client registration, callback URL, and token issuer claim.
+            console, client registration, callback URL, and token issuer claim.
           </p>
           <div className={styles.calloutLinks}>
             <Link href="/sso-demo">Watch the connected-app Single Sign-On demo</Link>
@@ -67,7 +67,7 @@ export default function Demo() {
           <section className={styles.videoSection} aria-labelledby="demo-video">
             <h2 id="demo-video">Watch the demo walkthrough</h2>
             <p>
-              This video shows the demo page, tenant admin portal, OAuth client setup,
+              This video shows the demo page, tenant console, OAuth client setup,
               and the NextAuth app signing in through OpenIssuer.
             </p>
             <div className={styles.videoFrame}>
@@ -120,8 +120,8 @@ export default function Demo() {
                     <dd><a href={demo.appUrl}>{demo.appUrl}</a></dd>
                   </div>
                   <div>
-                    <dt>Admin portal</dt>
-                    <dd><a href={demo.adminUrl}>{demo.adminUrl}</a></dd>
+                    <dt>Console</dt>
+                    <dd><a href={demo.consoleUrl}>{demo.consoleUrl}</a></dd>
                   </div>
                   <div>
                     <dt>Issuer</dt>

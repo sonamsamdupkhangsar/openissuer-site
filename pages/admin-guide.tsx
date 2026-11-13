@@ -3,7 +3,7 @@ import Link from 'next/link'
 import styles from '../styles/site.module.css'
 
 const clientSteps = [
-  'Open the admin portal for the same tenant host used by the application issuer.',
+  'Open the console for the same tenant host used by the application issuer.',
   'Create the OAuth client and select the required scopes and authorization code grant.',
   'Add the application callback URI exactly, including its base path and provider id.',
   'Submit the client form and store the generated client secret outside source control.',

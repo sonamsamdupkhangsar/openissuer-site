@@ -136,7 +136,7 @@ export default function Architecture() {
                 </p>
                 <div className={styles.calloutLinks}>
                   <a href="https://summit.openissuer.com/issuer/.well-known/openid-configuration">Summit issuer metadata</a>
-                  <a href="https://summit.admin.openissuer.com">Summit admin portal</a>
+                  <a href="https://summit.console.openissuer.com">Summit console</a>
                 </div>
               </article>
             </div>

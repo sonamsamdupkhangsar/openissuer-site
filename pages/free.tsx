@@ -229,11 +229,11 @@ export default function Free() {
             <p>
               The passkey experience protects the user authentication step of a real
               OAuth 2.0 or OpenID Connect authorization flow. Free users can register
-              an OAuth client in the tenant admin portal and connect an application to
+              an OAuth client in the tenant console and connect an application to
               the free issuer.
             </p>
             <ol>
-              <li>Open <a href="https://free.admin.openissuer.com">free.admin.openissuer.com</a>.</li>
+              <li>Open <a href="https://free.console.openissuer.com">free.console.openissuer.com</a>.</li>
               <li>Create an OAuth client using the authorization code grant.</li>
               <li>Add your application's redirect URI and select its scopes.</li>
               <li>Configure the application to use the OpenIssuer client credentials and issuer.</li>

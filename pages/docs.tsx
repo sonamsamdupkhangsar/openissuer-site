@@ -4,14 +4,14 @@ import styles from '../styles/site.module.css'
 
 const integrationSteps = [
   'Choose the tenant issuer URL for the customer or environment.',
-  'Register an OAuth client in that tenant admin portal.',
+  'Register an OAuth client in that tenant console.',
   'Add the application callback URL to the client registration.',
   'Configure the app with issuer, client id, client secret, and scopes.',
   'Start the authorization code flow with openid and profile scopes.',
 ]
 
 const nextAuthSteps = [
-  'Create an OAuth client in the tenant admin portal.',
+  'Create an OAuth client in the tenant console.',
   'Register the callback URL ending in /api/auth/callback/myauth.',
   'Configure the issuer, client id, client secret, and NextAuth secret.',
   'Deploy the app and verify the issuer and tenant claims in the session.',
@@ -132,9 +132,9 @@ export default function Docs() {
               <code>https://demo.openissuer.com/issuer</code>
             </article>
             <article>
-              <h2>Demo admin</h2>
-              <p>Admin portal for creating and inspecting demo OAuth clients.</p>
-              <code>https://demo.admin.openissuer.com</code>
+              <h2>Demo console</h2>
+              <p>Console for creating and inspecting demo OAuth clients.</p>
+              <code>https://demo.console.openissuer.com</code>
             </article>
             <article>
               <h2>Scopes</h2>
@@ -173,15 +173,15 @@ export default function Docs() {
           </section>
 
           <section className={styles.docsSection}>
-            <h2>Admin portals</h2>
+            <h2>Tenant consoles</h2>
             <p>
-              Tenant admins use the admin portal to manage OAuth clients, users,
+              Tenant admins use the console to manage OAuth clients, users,
               organizations, roles, and default organization access.
             </p>
             <div className={styles.linkGrid}>
               <Link href="/authorization-roles">Understand scoped authorization roles</Link>
-              <a href="https://demo.admin.openissuer.com">Open the demo admin portal</a>
-              <a href="https://youtu.be/gGxyLnDpPDI">Watch the admin portal walkthrough</a>
+              <a href="https://demo.console.openissuer.com">Open the demo console</a>
+              <a href="https://youtu.be/gGxyLnDpPDI">Watch the console walkthrough</a>
               <Link href="/admin-guide">Read the administration guide</Link>
             </div>
           </section>

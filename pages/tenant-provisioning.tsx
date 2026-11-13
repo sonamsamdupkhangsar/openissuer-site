@@ -99,8 +99,8 @@ export default function TenantProvisioning() {
               <figcaption>
                 <strong>Submit the request</strong>
                 Your request appears in request history after submission. For this example,
-                the generated admin URL is{' '}
-                <a href="https://summit.admin.openissuer.com">summit.admin.openissuer.com</a>.
+                the generated console URL is{' '}
+                <a href="https://summit.console.openissuer.com">summit.console.openissuer.com</a>.
               </figcaption>
             </figure>
             <p className={styles.callout}>
