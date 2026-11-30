@@ -241,6 +241,43 @@ export default function Free() {
             </div>
           </section>
 
+          <section className={styles.docsSection} aria-labelledby="oidc-metadata">
+            <h2 id="oidc-metadata">Free issuer and OIDC endpoints</h2>
+            <p>
+              Configure your application with the issuer URL below. The OpenID
+              Connect discovery document publishes the endpoints supported by the
+              free issuer, including authorization, token, and signing-key URLs.
+              Most OIDC libraries can read this document automatically from the
+              issuer URL.
+            </p>
+            <dl className={styles.endpointList}>
+              <div>
+                <dt>Issuer URL</dt>
+                <dd>
+                  <a
+                    href="https://free.openissuer.com/issuer"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    <code>https://free.openissuer.com/issuer</code>
+                  </a>
+                </dd>
+              </div>
+              <div>
+                <dt>OpenID Connect discovery document</dt>
+                <dd>
+                  <a
+                    href="https://free.openissuer.com/issuer/.well-known/openid-configuration"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    <code>https://free.openissuer.com/issuer/.well-known/openid-configuration</code>
+                  </a>
+                </dd>
+              </div>
+            </dl>
+          </section>
+
           <section className={styles.docsSection} aria-labelledby="secure-with-passkeys">
             <h2 id="secure-with-passkeys">Secure sign-in with a passkey</h2>
             <ol>
