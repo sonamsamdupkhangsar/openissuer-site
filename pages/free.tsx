@@ -1,5 +1,6 @@
 import Head from 'next/head'
 import Link from 'next/link'
+import SiteNavigation from '../components/SiteNavigation'
 import { useEffect, useState } from 'react'
 import styles from '../styles/site.module.css'
 
@@ -44,18 +45,7 @@ export default function Free() {
         />
       </Head>
       <main className={styles.page}>
-        <nav className={styles.nav} aria-label="Main navigation">
-          <Link href="/" className={styles.brand}>OpenIssuer</Link>
-          <div className={styles.navLinks}>
-            <Link href="/architecture">Architecture</Link>
-            <Link href="/demo">Demo</Link>
-            <Link href="/free">Free</Link>
-            <Link href="/admin-guide">Admin guide</Link>
-            <Link href="/operations-guide">Operations</Link>
-            <Link href="/docs">Docs</Link>
-            <Link href="/tenant-provisioning">Request a tenant</Link>
-          </div>
-        </nav>
+        <SiteNavigation />
 
         <section className={styles.contentPage}>
           <p className={styles.eyebrow}>Free evaluation</p>

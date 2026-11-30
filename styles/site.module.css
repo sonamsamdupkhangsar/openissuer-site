@@ -21,8 +21,18 @@
   display: flex;
   align-items: center;
   gap: 22px;
-  color: #46514d;
-  font-size: 0.95rem;
+  color: #243b32;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.navLinks a {
+  transition: color 150ms ease;
+}
+
+.navLinks a:hover,
+.navLinks a:focus-visible {
+  color: #17633f;
 }
 
 .hero {
@@ -87,7 +97,7 @@
 }
 
 .primaryAction {
-  background: #13211d;
+  background: #2d7654;
   color: #fff;
 }
 
@@ -283,7 +293,7 @@
   display: grid;
   place-items: center;
   border-radius: 50%;
-  background: #13211d;
+  background: #2d7654;
   color: #fff;
   font-weight: 800;
 }
@@ -311,7 +321,7 @@
   text-align: center;
   padding: 12px;
   border-radius: 8px;
-  background: #13211d;
+  background: #2d7654;
   color: #fff;
   font-weight: 800;
 }
@@ -432,6 +442,34 @@
   width: 100%;
   height: 100%;
   border: 0;
+}
+
+.contactFormFrame {
+  min-height: 650px;
+  margin-top: 28px;
+  overflow: hidden;
+  border: 1px solid #d8ded8;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.contactFormFrame iframe {
+  display: block;
+  width: 100%;
+  min-height: 650px;
+  border: 0;
+}
+
+.contactFallback {
+  margin-top: 14px;
+  font-size: 0.95rem !important;
+}
+
+.contactFallback a {
+  color: #17633f;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .screenshotSection {
@@ -623,7 +661,7 @@
 }
 
 .roleTableHeader {
-  background: #13211d;
+  background: #2d7654;
   color: #fff;
   font-weight: 800;
 }
@@ -654,7 +692,7 @@
 }
 
 .serviceTableHeader {
-  background: #13211d;
+  background: #2d7654;
   color: #fff;
   font-weight: 800;
 }
@@ -681,17 +719,17 @@
   margin: 18px 0 0;
   padding: 18px;
   overflow-x: auto;
-  border: 1px solid #31413c;
+  border: 1px solid #c7d8cb;
   border-radius: 6px;
-  background: #121917;
-  color: #cce8d5;
+  background: #edf5ef;
+  color: #24382d;
   font-size: 0.9rem;
   line-height: 1.65;
 }
 
 .commandBlock code {
   font: inherit;
-  color: #cce8d5;
+  color: #24382d;
 }
 
 .warningBlock {
@@ -815,7 +853,7 @@
   display: grid;
   place-items: center;
   border-radius: 50%;
-  background: #13211d;
+  background: #2d7654;
   color: #fff;
   font-size: 0.78rem;
   font-weight: 900;
@@ -927,7 +965,7 @@
 }
 
 .apiTableHeader {
-  background: #13211d;
+  background: #2d7654;
   color: #fff;
   font-weight: 800;
 }
@@ -938,7 +976,7 @@
 }
 
 .securityTableHeader {
-  background: #13211d;
+  background: #2d7654;
   color: #fff;
   font-weight: 800;
 }
@@ -990,6 +1028,8 @@
   }
 
   .navLinks {
+    flex-wrap: wrap;
+    justify-content: flex-end;
     gap: 12px;
     font-size: 0.88rem;
   }
