@@ -16,6 +16,10 @@ const demos = [
 
 const demoVideoUrl = 'https://youtu.be/gGxyLnDpPDI'
 const demoVideoEmbedUrl = 'https://www.youtube.com/embed/gGxyLnDpPDI'
+const backChannelLogoutVideoUrl = 'https://youtu.be/igfdU3jfEZs'
+const backChannelLogoutEmbedUrl = 'https://www.youtube.com/embed/igfdU3jfEZs'
+const backChannelLogoutReadmeUrl =
+  'https://github.com/sonamsamdupkhangsar/openissuer-site/blob/main/docs/oidc-back-channel-logout-demo.md'
 
 const passkeyVideos = [
   {
@@ -70,6 +74,32 @@ export default function Demo() {
             </div>
             <div className={styles.calloutLinks}>
               <a href={demoVideoUrl}>Open the demo video on YouTube</a>
+            </div>
+          </section>
+
+          <section className={styles.videoSection} aria-labelledby="back-channel-logout-demo">
+            <h2 id="back-channel-logout-demo">OIDC back-channel logout demo</h2>
+            <p>
+              Follow a reported security signal through OrgAdmin review, manual
+              authorization revocation, and back-channel logout to an affected Java
+              application. The walkthrough also checks the saved access token with
+              introspection.
+            </p>
+            <div className={styles.videoFrame}>
+              <iframe
+                src={backChannelLogoutEmbedUrl}
+                title="OpenIssuer OIDC back-channel logout demo"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowFullScreen
+              />
+            </div>
+            <div className={styles.calloutLinks}>
+              <a href={backChannelLogoutVideoUrl} target="_blank" rel="noreferrer">
+                Watch the OIDC back-channel logout demo on YouTube
+              </a>
+              <a href={backChannelLogoutReadmeUrl} target="_blank" rel="noreferrer">
+                Read the demo walkthrough and scripts
+              </a>
             </div>
           </section>
 
