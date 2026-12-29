@@ -85,6 +85,11 @@ export default function Demo() {
               application. The walkthrough also checks the saved access token with
               introspection.
             </p>
+            <div className={`${styles.calloutLinks} ${styles.stackedLinks}`}>
+              <a href={backChannelLogoutReadmeUrl} target="_blank" rel="noreferrer">
+                OIDC back-channel logout setup guide and demo steps
+              </a>
+            </div>
             <div className={styles.videoFrame}>
               <iframe
                 src={backChannelLogoutEmbedUrl}
@@ -96,9 +101,6 @@ export default function Demo() {
             <div className={styles.calloutLinks}>
               <a href={backChannelLogoutVideoUrl} target="_blank" rel="noreferrer">
                 Watch the OIDC back-channel logout demo on YouTube
-              </a>
-              <a href={backChannelLogoutReadmeUrl} target="_blank" rel="noreferrer">
-                Read the demo walkthrough and scripts
               </a>
             </div>
           </section>
